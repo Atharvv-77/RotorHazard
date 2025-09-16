@@ -1,5 +1,5 @@
 ![RotorHazard Logo](/src/server/static/image/RotorHazard%20Logo.svg)
-
+dfvhasvfsevf
 # RotorHazard
 **FPV Race Timing and Event Management**
 
@@ -92,3 +92,5 @@ Many additional resources are available from the [Wiki](https://github.com/Rotor
 To report bugs or request features, please [post a GitHub issue](https://github.com/RotorHazard/RotorHazard/issues). When reporting issues, use the "Download Logs" button and include the generated '.zip' file.
 
 Community contributions are welcome and encouraged; see [Development](doc/Development.md) for more information.
+
+erhrthtrh
